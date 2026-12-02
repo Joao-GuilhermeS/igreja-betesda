@@ -1,47 +1,52 @@
-# Igreja Betesda
+# Igreja Betesda Central
 
-Site institucional estático da Igreja Betesda Central. Reúne informações sobre a igreja e permite navegar por páginas de história, ministérios, pequenos grupos, eventos, temas anuais e contato.
+Site institucional estático da Igreja Betesda Central, em Quixeramobim, Ceará. A aplicação reúne informações da igreja, ministérios, pequenos grupos, eventos, temas anuais e contato.
 
 ## Funcionalidades
 
-- Páginas institucionais e páginas individuais dos ministérios.
-- Listagem de eventos e páginas de detalhes selecionadas pelo parâmetro `id` da URL.
-- Detalhes de pequenos grupos e galerias selecionados pelo parâmetro `grupo`.
-- Galerias de imagens com visualização ampliada (lightbox) nas páginas que as incluem.
-- Links externos para redes sociais e localização.
+- Navegação por páginas institucionais e páginas de ministérios.
+- Listagem de eventos e detalhes selecionados pelo parâmetro `id` da URL.
+- Detalhes de pequenos grupos selecionados pelo parâmetro `grupo`.
+- Galerias de imagens com visualização ampliada.
+- Links para redes sociais e localização.
 
 ## Tecnologias
 
-- HTML5, CSS3 e JavaScript.
-- Bootstrap 5 e Bootstrap Icons, carregados por CDN. As versões referenciadas variam entre as páginas.
-
+- HTML5 semântico, CSS3 e JavaScript em módulos ES.
+- Bootstrap e Bootstrap Icons carregados por CDN.
+- Organização JavaScript no padrão Model-View-Controller (MVC): Models concentram os dados; Views atualizam o DOM; Controllers coordenam dados, navegação e interações.
 
 ## Estrutura do projeto
 
 ```text
 .
-├── index.html
-├── assets/
-│   └── images/       # Logo e imagens de eventos, ministérios, grupos e temas
-├── css/
-│   └── style.css     # Estilos compartilhados
+├── assets/images/             # Imagens da igreja, eventos, ministérios e grupos
+├── css/style.css              # Estilos do site
+├── docs/                      # Documentação do problema, público e solução
 ├── js/
-│   └── main.js       # Dados e interações de eventos, grupos e galerias
-└── pages/
-    ├── *.html        # Páginas institucionais e de conteúdo
-    └── ministerios/  # Páginas individuais dos ministérios
+│   ├── main.js                # Inicialização dos controllers
+│   ├── model/                 # Dados dos eventos e pequenos grupos
+│   ├── view/                  # Renderização de conteúdo no DOM
+│   └── controller/            # Navegação, páginas e galerias
+├── pages/                     # Páginas institucionais e de conteúdo
+└── index.html
 ```
 
-## Pré-requisitos
+## Integrantes da equipe
 
-- Navegador atualizado.
-- Acesso à internet para carregar Bootstrap, Bootstrap Icons e conteúdos externos incorporados nas páginas.
+Preencher uma linha para cada integrante antes da entrega:
 
+- Nome completo: [preencher] | Matrícula: [preencher] | Curso: [preencher]
 
+## Execução local
 
-## Instalação e execução
+Como o site usa módulos JavaScript, abra-o por um servidor HTTP local, não diretamente pelo protocolo `file://`.
 
-Não é necessária instalação de dependências. Abra o arquivo `index.html` em um navegador. É necessária conexão com a internet para carregar Bootstrap, Bootstrap Icons e conteúdos externos.
+1. Instale um navegador atualizado e tenha acesso à internet para os recursos carregados por CDN.
+2. Na raiz do repositório, execute `python -m http.server 8000`.
+3. Acesse `http://localhost:8000`.
+
+Não há dependências locais nem backend para instalar. O conteúdo dos eventos e dos pequenos grupos permanece em arquivos JavaScript; o site não envia dados de formulários a um servidor.
 
 ## Acessos principais
 
@@ -53,24 +58,25 @@ Não é necessária instalação de dependências. Abra o arquivo `index.html` e
 - Detalhe de evento: `/pages/evento.html?id=retiro-mib`
 - Detalhe de pequeno grupo: `/pages/pg.html?grupo=sintonia`
 - Temas e contato: `/pages/temas.html` e `/pages/contato.html`
-- Página de um ministério: `/pages/ministerios/betesda-kids.html`
 
-Os parâmetros `id` e `grupo` correspondem a dados definidos no JavaScript; valores não cadastrados não representam registros disponíveis.
+Os parâmetros `id` e `grupo` correspondem a registros existentes nos Models.
 
 ## Público beneficiado
 
-O público atendido é a comunidade religiosa da Igreja Betesda Central, em Quixeramobim, Ceará, incluindo membros, participantes dos ministérios e pequenos grupos, visitantes e pessoas que procuram informações sobre a igreja. A instituição apresenta no site atividades como cultos, ministérios, pequenos grupos, eventos, acolhimento e ações do Betesda Social.
+A comunidade religiosa da Igreja Betesda Central, incluindo membros, participantes dos ministérios e pequenos grupos, visitantes e pessoas que procuram informações sobre a igreja.
 
 ## Interação realizada
 
-A proposta surgiu de contato direto com Michael, que já havia manifestado a necessidade de um serviço para a igreja. Conversações foram feitas bem como o levantamento das necessidades e confirmação da proposta. Com o levantamento dos requisitos foi dada inicio a implementação direta.
+A proposta surgiu de contato direto com Michael, que manifestou a necessidade de um serviço para a igreja. Foram realizadas conversas para levantar necessidades e confirmar a proposta.
 
-## Problema identificado
+## Problema e proposta
 
-Falta de controle das informações e divugações, solução implementada: Centralizar toda a comunicação institucional (eventos, ministérios, pequenos grupos e contatos) em um único ponto de acesso público, eliminating a dependência de redes sociais ou avisos fragmentados. Ao adotar uma arquitetura de páginas estáticas, a aplicação resolve o problema de comunicação da igreja com custo zero de infraestrutura inicial, alta velocidade de carregamento e manutenção simplificada.
+A comunicação institucional e a divulgação de atividades estavam distribuídas por diferentes canais. O site centraliza informações sobre eventos, ministérios, pequenos grupos, história e contato em um único ponto público de acesso. O diagnóstico comunitário e os objetivos da solução estão descritos em [docs/README.md](docs/README.md).
 
-## Escopo da primeira versão
+## Interação e validação
 
-A primeira versão tem como objetivo disponibilizar informações institucionais em um site multipágina. Inclui páginas sobre a igreja e sua história, listagens e páginas individuais de ministérios, pequenos grupos, temas anuais, eventos e contato, além de galerias de imagens e navegação entre páginas.
+O README da primeira etapa registra a conversa inicial com um representante da igreja e o levantamento de necessidades. A validação da aplicação nesta etapa deve ser registrada em [docs/validacao-comunidade.md](docs/validacao-comunidade.md), incluindo data, participantes, retorno recebido e ajustes realizados.
 
-O escopo é informativo e estático: não há backend, banco de dados, autenticação, painel administrativo ou envio de formulários ao servidor. O conteúdo e os dados usados para montar detalhes de eventos e pequenos grupos estão nos próprios arquivos do projeto; alterações são feitas diretamente neles.
+## Escopo
+
+A aplicação é informativa e estática. Não possui backend, banco de dados, autenticação ou painel administrativo; alterações de conteúdo são feitas nos arquivos do projeto.
