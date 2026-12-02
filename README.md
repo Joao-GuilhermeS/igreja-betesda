@@ -20,17 +20,22 @@ Site institucional estático da Igreja Betesda Central, em Quixeramobim, Ceará.
 
 ```text
 .
-├── assets/images/             # Imagens da igreja, eventos, ministérios e grupos
-├── css/style.css              # Estilos do site
-├── docs/                      # Documentação do problema, público e solução
+├── assets/images/             # Imagens agrupadas por tipo de conteúdo
+├── css/
+│   ├── style.css              # Agregador dos estilos
+│   └── modules/               # Estilos da camada visual por área
+├── docs/                      # Diagnóstico, arquitetura e validação
 ├── js/
-│   ├── main.js                # Inicialização dos controllers
-│   ├── model/                 # Dados dos eventos e pequenos grupos
-│   ├── view/                  # Renderização de conteúdo no DOM
-│   └── controller/            # Navegação, páginas e galerias
-├── pages/                     # Páginas institucionais e de conteúdo
+│   ├── main.js                # Inicializa os controllers
+│   ├── model/                 # Dados e consultas
+│   ├── view/                  # Renderização dinâmica no DOM
+│   └── controller/            # Fluxos e interações
+├── pages/                     # Páginas HTML do site
+│   └── ministerios/           # Páginas individuais dos ministérios
 └── index.html
 ```
+
+O padrão MVC organiza as responsabilidades do JavaScript. As páginas HTML, os estilos e as imagens formam a camada visual; a documentação permanece separada do código executável. Veja [docs/arquitetura.md](docs/arquitetura.md) para o mapa completo.
 
 ## Integrantes da equipe
 

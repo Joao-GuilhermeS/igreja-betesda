@@ -1,0 +1,1464 @@
+/* =========================================================
+   PÁGINA — PEQUENOS GRUPOS
+========================================================= */
+
+
+/* ---------- Cabeçalho ---------- */
+
+.pg-header {
+    background: linear-gradient(
+        135deg,
+        #4a2118,
+        #6b2d1f
+    );
+
+    background-size: cover;
+    background-position: center;
+
+    padding: 120px 0 90px;
+
+    color: #fff;
+
+    text-align: center;
+}
+
+
+.pg-header .pagina-header-label {
+    color: #e7a15a;
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+
+.pg-header h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+
+    font-weight: 700;
+
+    max-width: 850px;
+
+    margin: 0 auto 20px;
+
+    line-height: 1.15;
+}
+
+
+.pg-header p:last-child {
+    max-width: 700px;
+
+    margin: 0 auto;
+
+    font-size: 1.1rem;
+
+    line-height: 1.8;
+
+    color: rgba(255, 255, 255, 0.85);
+}
+
+
+
+/* ---------- Introdução ---------- */
+
+.pg-intro {
+    padding: 100px 0;
+
+    background-color: #fff;
+}
+
+
+.pg-intro h2,
+.pg-lista-header h2,
+.pg-lideranca h2,
+.pg-final h2 {
+    color: #4a2417;
+
+    font-size: clamp(2rem, 4vw, 3rem);
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    margin-bottom: 25px;
+}
+
+
+.pg-intro p {
+    color: #666;
+
+    font-size: 1.05rem;
+
+    line-height: 1.8;
+}
+
+
+.section-subtitle {
+    color: #a84b27;
+
+    font-size: 0.8rem;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 12px;
+}
+
+
+
+/* ---------- Informação sobre horários ---------- */
+
+.pg-horarios {
+    display: flex;
+
+    gap: 18px;
+
+    align-items: flex-start;
+
+    margin-top: 30px;
+
+    padding: 22px;
+
+    border-left: 4px solid #a84b27;
+
+    background: #faf7f4;
+}
+
+
+.pg-horarios > i {
+    color: #a84b27;
+
+    font-size: 1.7rem;
+
+    flex-shrink: 0;
+}
+
+
+.pg-horarios strong {
+    display: block;
+
+    color: #4a2417;
+
+    margin-bottom: 5px;
+}
+
+
+.pg-horarios p {
+    margin: 0;
+
+    font-size: 0.95rem;
+}
+
+
+
+/* ---------- Versículo ---------- */
+
+.pg-versiculo {
+    position: relative;
+
+    padding: 55px 40px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #5a2c1d,
+            #7c3821
+        );
+
+    color: white;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 40px rgba(74, 36, 23, 0.18);
+}
+
+
+.pg-versiculo i {
+    font-size: 3rem;
+
+    color: #e7a15a;
+
+    opacity: 0.8;
+}
+
+
+.pg-versiculo p {
+    color: white;
+
+    font-size: 1.25rem;
+
+    font-weight: 500;
+
+    font-style: italic;
+
+    line-height: 1.7;
+
+    margin: 15px 0 20px;
+}
+
+
+.pg-versiculo span {
+    color: #f0b875;
+
+    font-weight: 600;
+}
+
+
+
+/* ---------- Liderança ---------- */
+
+.pg-lideranca {
+    padding: 100px 0;
+
+    background-color: #f8f4f1;
+}
+
+
+.pg-lideranca-content {
+    text-align: center;
+
+    max-width: 800px;
+
+    margin: 0 auto;
+}
+
+
+.pg-lideranca-content > p:not(.section-subtitle) {
+    color: #666;
+
+    line-height: 1.8;
+}
+
+
+.pg-supervisores {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+    margin-top: 45px;
+}
+
+
+.pg-supervisor {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    text-align: left;
+
+    background: white;
+
+    padding: 20px 28px;
+
+    border-radius: 14px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+
+    min-width: 260px;
+}
+
+
+.pg-supervisor-icon {
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 50%;
+
+    background: #a84b27;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 1.4rem;
+
+    flex-shrink: 0;
+}
+
+
+.pg-supervisor h3 {
+    color: #4a2417;
+
+    font-size: 1.05rem;
+
+    margin: 0 0 3px;
+}
+
+
+.pg-supervisor span {
+    color: #888;
+
+    font-size: 0.85rem;
+}
+
+
+
+/* ---------- Lista ---------- */
+
+.pg-lista {
+    padding: 100px 0;
+
+    background: #fff;
+}
+
+
+.pg-lista-header {
+    text-align: center;
+
+    max-width: 700px;
+
+    margin: 0 auto 55px;
+}
+
+
+.pg-lista-header > p:last-child {
+    color: #777;
+
+    line-height: 1.7;
+}
+
+
+
+/* ---------- Cards ---------- */
+
+.pg-card {
+    height: 100%;
+
+    background: #fff;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.pg-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 18px 45px rgba(74, 36, 23, 0.16);
+}
+
+
+
+/* ---------- Foto do card ---------- */
+
+.pg-card-image {
+    height: 250px;
+
+    overflow: hidden;
+
+    position: relative;
+}
+
+
+.pg-card-image::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(0, 0, 0, 0.25),
+            transparent 45%
+        );
+
+    pointer-events: none;
+}
+
+
+.pg-card-image img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+
+.pg-card:hover .pg-card-image img {
+    transform: scale(1.06);
+}
+
+
+
+/* ---------- Conteúdo ---------- */
+
+.pg-card-content {
+    padding: 25px;
+}
+
+
+.pg-categoria {
+    display: inline-block;
+
+    color: #a84b27;
+
+    font-size: 0.7rem;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+}
+
+
+.pg-card-content h3 {
+    color: #4a2417;
+
+    font-size: 1.45rem;
+
+    font-weight: 700;
+
+    margin-bottom: 12px;
+}
+
+
+.pg-descricao {
+    color: #777;
+
+    font-size: 0.95rem;
+
+    line-height: 1.7;
+
+    min-height: 52px;
+
+    margin-bottom: 20px;
+}
+
+
+
+/* ---------- Líderes ---------- */
+
+.pg-lideres {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid #eee;
+
+    color: #666;
+
+    font-size: 0.85rem;
+
+    line-height: 1.5;
+}
+
+
+.pg-lideres i {
+    color: #a84b27;
+
+    font-size: 1rem;
+
+    margin-top: 2px;
+}
+
+
+.pg-lideres strong {
+    color: #4a2417;
+}
+
+
+
+/* ---------- Instagram ---------- */
+
+.pg-instagram {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    margin-top: 15px;
+
+    color: #a84b27;
+
+    font-size: 0.82rem;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+
+.pg-instagram:hover {
+    color: #7c321c;
+
+    text-decoration: underline;
+}
+
+
+.pg-instagram i {
+    font-size: 1rem;
+}
+
+
+.pg-sem-instagram {
+    display: block;
+
+    margin-top: 15px;
+
+    color: #aaa;
+
+    font-size: 0.78rem;
+
+    font-style: italic;
+}
+
+
+
+/* ---------- Chamada final ---------- */
+
+.pg-final {
+    padding: 100px 0;
+
+    background:
+        linear-gradient(
+            rgba(74, 36, 23, 0.94),
+            rgba(74, 36, 23, 0.94)
+        ),
+        url("../assets/images/home-site-Betesda.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    color: white;
+
+    text-align: center;
+}
+
+
+.pg-final-content {
+    max-width: 750px;
+
+    margin: 0 auto;
+}
+
+
+.pg-final .section-subtitle {
+    color: #e7a15a;
+}
+
+
+.pg-final h2 {
+    color: white;
+
+    margin-bottom: 20px;
+}
+
+
+.pg-final p:not(.section-subtitle) {
+    color: rgba(255, 255, 255, 0.82);
+
+    font-size: 1.05rem;
+
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+
+.btn-primary-custom {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 13px 25px;
+
+    background: #b6532d;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 30px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.btn-primary-custom:hover {
+    background: #913d20;
+
+    color: white;
+
+    transform: translateY(-2px);
+}
+
+
+
+/* =========================================================
+   RESPONSIVIDADE — PEQUENOS GRUPOS
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .pg-header {
+        padding: 90px 0 70px;
+    }
+
+
+    .pg-intro,
+    .pg-lideranca,
+    .pg-lista,
+    .pg-final {
+        padding: 70px 0;
+    }
+
+
+    .pg-versiculo {
+        padding: 40px 25px;
+    }
+
+
+    .pg-card-image {
+        height: 230px;
+    }
+
+
+    .pg-supervisor {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .pg-header h1 {
+        font-size: 2.3rem;
+    }
+
+
+    .pg-header p:last-child {
+        font-size: 1rem;
+    }
+
+
+    .pg-card-image {
+        height: 240px;
+    }
+
+
+    .pg-card-content {
+        padding: 22px;
+    }
+
+
+    .pg-horarios {
+        padding: 18px;
+    }
+
+}
+
+/* =========================================================
+   PÁGINA INDIVIDUAL — PEQUENO GRUPO
+========================================================= */
+
+
+/* ---------- Cabeçalho ---------- */
+
+.pg-detalhe-header {
+    background:
+        linear-gradient(
+            rgba(61, 30, 18, 0.93),
+            rgba(61, 30, 18, 0.93)
+        ),
+        url("../assets/images/home-site-Betesda.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    padding: 55px 0 100px;
+
+    color: white;
+}
+
+
+.pg-voltar {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    text-decoration: none;
+
+    font-size: 0.9rem;
+
+    transition: color 0.2s ease;
+
+    margin-bottom: 70px;
+}
+
+
+.pg-voltar:hover {
+    color: white;
+}
+
+
+.pg-detalhe-header-content {
+    max-width: 850px;
+
+    text-align: center;
+
+    margin: 0 auto;
+}
+
+
+.pg-detalhe-header-content .pg-categoria {
+    color: #e7a15a;
+}
+
+
+.pg-detalhe-header-content h1 {
+    font-size: clamp(3rem, 7vw, 5rem);
+
+    line-height: 1.05;
+
+    font-weight: 700;
+
+    margin: 10px 0 20px;
+}
+
+
+.pg-detalhe-header-content p {
+    max-width: 700px;
+
+    margin: 0 auto;
+
+    color: rgba(255, 255, 255, 0.82);
+
+    font-size: 1.1rem;
+
+    line-height: 1.8;
+}
+
+
+
+/* ---------- Informações ---------- */
+
+.pg-detalhe-info {
+    padding: 110px 0;
+
+    background: white;
+}
+
+
+.pg-detalhe-foto {
+    height: 550px;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow: 0 20px 50px rgba(74, 36, 23, 0.15);
+}
+
+
+.pg-detalhe-foto img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+.pg-detalhe-texto {
+    padding-left: 20px;
+}
+
+
+.pg-detalhe-texto h2 {
+    color: #4a2417;
+
+    font-size: clamp(2rem, 4vw, 3rem);
+
+    line-height: 1.2;
+
+    margin-bottom: 25px;
+
+    font-weight: 700;
+}
+
+
+.pg-detalhe-texto > p:not(.section-subtitle) {
+    color: #666;
+
+    font-size: 1.05rem;
+
+    line-height: 1.9;
+
+    margin-bottom: 35px;
+}
+
+
+
+/* ---------- Liderança ---------- */
+
+.pg-detalhe-lideres {
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 20px;
+
+    background: #faf7f4;
+
+    border-left: 4px solid #a84b27;
+
+    margin-bottom: 20px;
+}
+
+
+.pg-detalhe-icone {
+    width: 55px;
+
+    height: 55px;
+
+    background: #a84b27;
+
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 1.3rem;
+
+    flex-shrink: 0;
+}
+
+
+.pg-detalhe-lideres span {
+    display: block;
+
+    color: #999;
+
+    font-size: 0.7rem;
+
+    letter-spacing: 2px;
+
+    font-weight: 700;
+
+    margin-bottom: 4px;
+}
+
+
+.pg-detalhe-lideres strong {
+    display: block;
+
+    color: #4a2417;
+
+    font-size: 1rem;
+}
+
+
+
+/* ---------- Instagram ---------- */
+
+.pg-detalhe-instagram {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #a84b27;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    font-size: 0.9rem;
+
+    transition: color 0.2s ease;
+}
+
+
+.pg-detalhe-instagram:hover {
+    color: #7c321c;
+
+    text-decoration: underline;
+}
+
+
+.pg-detalhe-instagram i {
+    font-size: 1.1rem;
+}
+
+
+
+/* ---------- Galeria ---------- */
+
+.pg-galeria {
+    padding: 100px 0;
+
+    background: #f8f4f1;
+}
+
+.pg-galeria-header {
+    max-width: 700px;
+
+    margin: 0 auto 55px;
+
+    text-align: center;
+}
+
+
+.pg-galeria-header h2 {
+    color: #4a2417;
+
+    font-size: clamp(2rem, 4vw, 3rem);
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+
+.pg-galeria-header p:last-child {
+    color: #777;
+
+    line-height: 1.7;
+}
+
+
+.pg-galeria-item {
+    height: 300px;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    background: #ddd;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    cursor: pointer;
+}
+
+
+.pg-galeria-item img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+
+.pg-galeria-item:hover img {
+    transform: scale(1.07);
+}
+
+
+
+/* ---------- Final ---------- */
+
+.pg-detalhe-final {
+    padding: 110px 0;
+
+    background:
+        linear-gradient(
+            rgba(74, 36, 23, 0.95),
+            rgba(74, 36, 23, 0.95)
+        ),
+        url("../assets/images/home-site-Betesda.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    color: white;
+
+    text-align: center;
+}
+
+
+.pg-detalhe-final-content {
+    max-width: 700px;
+
+    margin: 0 auto;
+}
+
+
+.pg-detalhe-final-content > i {
+    color: #e7a15a;
+
+    font-size: 2rem;
+
+    margin-bottom: 20px;
+}
+
+
+.pg-detalhe-final-content h2 {
+    color: white;
+
+    font-size: clamp(2rem, 4vw, 3rem);
+
+    line-height: 1.2;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+
+.pg-detalhe-final-content p {
+    color: rgba(255, 255, 255, 0.8);
+
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+
+
+/* ---------- Responsividade ---------- */
+
+@media (max-width: 991px) {
+
+    .pg-detalhe-texto {
+        padding-left: 0;
+    }
+
+
+    .pg-detalhe-foto {
+        height: 450px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .pg-detalhe-header {
+        padding: 40px 0 75px;
+    }
+
+
+    .pg-voltar {
+        margin-bottom: 50px;
+    }
+
+
+    .pg-detalhe-info,
+    .pg-galeria,
+    .pg-detalhe-final {
+        padding: 75px 0;
+    }
+
+
+    .pg-detalhe-foto {
+        height: 400px;
+    }
+
+
+    .pg-galeria-item {
+        height: 250px;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .pg-detalhe-header-content h1 {
+        font-size: 3rem;
+    }
+
+
+    .pg-detalhe-foto {
+        height: 350px;
+    }
+
+
+    .pg-galeria-item {
+        height: 220px;
+    }
+
+
+    .pg-detalhe-lideres {
+        align-items: flex-start;
+    }
+
+}
+
+/* ---------- Botão dos cards de PG ---------- */
+
+.pg-conhecer {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: 20px;
+
+    color: #a84b27;
+
+    font-size: 0.9rem;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+        gap 0.3s ease,
+        color 0.3s ease;
+}
+
+
+.pg-conhecer:hover {
+    color: #7c321c;
+
+    gap: 13px;
+}
+
+
+.pg-conhecer i {
+    font-size: 1rem;
+}
+
+/* =========================================================
+   LIGHTBOX DOS PEQUENOS GRUPOS
+========================================================= */
+
+.pg-lightbox {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 40px;
+
+    background: rgba(25, 12, 8, 0.94);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    pointer-events: none;
+
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease;
+}
+
+
+.pg-lightbox.ativo {
+    opacity: 1;
+
+    visibility: visible;
+
+    pointer-events: auto;
+}
+
+
+/* ---------- Conteúdo ---------- */
+
+.pg-lightbox-conteudo {
+    position: relative;
+
+    max-width: min(1000px, 85vw);
+
+    max-height: 85vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+.pg-lightbox-conteudo img {
+    display: block;
+
+    max-width: 100%;
+
+    max-height: 78vh;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.45);
+
+    animation: lightboxEntrada 0.3s ease;
+}
+
+
+@keyframes lightboxEntrada {
+
+    from {
+        opacity: 0;
+
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: scale(1);
+    }
+
+}
+
+
+/* ---------- Botão fechar ---------- */
+
+.pg-lightbox-fechar {
+    position: absolute;
+
+    top: 25px;
+
+    right: 30px;
+
+    z-index: 2;
+
+    width: 48px;
+
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 50%;
+
+    color: #fff;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    font-size: 1.1rem;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.pg-lightbox-fechar:hover {
+    background: rgba(255, 255, 255, 0.22);
+
+    transform: rotate(90deg);
+}
+
+
+/* ---------- Botões de navegação ---------- */
+
+.pg-lightbox-nav {
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 52px;
+
+    height: 52px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 50%;
+
+    color: #fff;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    font-size: 1.2rem;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.pg-lightbox-nav:hover {
+    background: rgba(255, 255, 255, 0.22);
+}
+
+
+.pg-lightbox-anterior {
+    left: 30px;
+}
+
+
+.pg-lightbox-proximo {
+    right: 30px;
+}
+
+
+.pg-lightbox-anterior:hover {
+    transform:
+        translateY(-50%)
+        translateX(-3px);
+}
+
+
+.pg-lightbox-proximo:hover {
+    transform:
+        translateY(-50%)
+        translateX(3px);
+}
+
+
+/* ---------- Contador ---------- */
+
+.pg-lightbox-contador {
+    margin-top: 14px;
+
+    color: rgba(255, 255, 255, 0.85);
+
+    font-size: 0.9rem;
+
+    font-weight: 600;
+
+    letter-spacing: 0.05em;
+}
+
+
+/* =========================================================
+   RESPONSIVIDADE
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .pg-lightbox {
+        padding: 20px;
+    }
+
+
+    .pg-lightbox-conteudo {
+        max-width: 92vw;
+
+        max-height: 80vh;
+    }
+
+
+    .pg-lightbox-conteudo img {
+        display: block;
+        max-width: 100%;
+        max-height: 78hv;
+        object-fit: contain;
+        border-radius: 8px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+        animation: lightboxEntrada 0.3s ease;
+        user-select: none;
+        -webkit-user-drag: none;
+        touch-action: pan-y;
+    }
+
+
+    .pg-lightbox-fechar {
+        top: 15px;
+
+        right: 15px;
+
+        width: 42px;
+
+        height: 42px;
+    }
+
+
+    .pg-lightbox-nav {
+        width: 42px;
+
+        height: 42px;
+
+        font-size: 1rem;
+    }
+
+
+    .pg-lightbox-anterior {
+        left: 10px;
+    }
+
+
+    .pg-lightbox-proximo {
+        right: 10px;
+    }
+
+}
