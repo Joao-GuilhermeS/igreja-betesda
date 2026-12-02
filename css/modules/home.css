@@ -1,0 +1,980 @@
+/* ========================================
+   PROGRAMAÇÃO
+======================================== */
+
+.programacao {
+    padding: 100px 0;
+    background-color: var(--branco);
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin-bottom: 20px;
+
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.2;
+
+    color: var(--marrom-escuro);
+}
+
+.section-heading > p:last-child {
+    max-width: 650px;
+    margin: 0 auto;
+
+    font-size: 1.05rem;
+    line-height: 1.7;
+
+    color: #5a504b;
+}
+
+
+/* ========================================
+   CARDS DE PROGRAMAÇÃO
+======================================== */
+
+.programacao-card {
+    height: 100%;
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 25px;
+
+    padding: 35px;
+
+    background-color: var(--creme);
+
+    border-radius: 12px;
+
+    border-left: 5px solid var(--laranja);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.programacao-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 30px rgba(58, 31, 22, 0.10);
+}
+
+.programacao-icon {
+    min-width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background-color: var(--marrom-escuro);
+    color: var(--laranja);
+
+    font-size: 1.4rem;
+}
+
+.programacao-dia {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 0.8rem;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: var(--vermelho);
+}
+
+.programacao-card h3 {
+    margin-bottom: 8px;
+
+    color: var(--marrom-escuro);
+
+    font-size: 1.5rem;
+}
+
+.programacao-horario {
+    margin-bottom: 12px;
+
+    font-weight: 700;
+
+    color: var(--laranja);
+}
+
+.programacao-card p:last-child {
+    margin-bottom: 0;
+
+    line-height: 1.7;
+
+    color: #5a504b;
+}
+
+
+/* ========================================
+   PEQUENOS GRUPOS
+======================================== */
+
+.pequenos-grupos-card {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+
+    padding: 50px;
+
+    background-color: var(--marrom-escuro);
+
+    border-radius: 12px;
+
+    overflow: hidden;
+}
+
+.pg-content {
+    position: relative;
+    z-index: 1;
+
+    max-width: 750px;
+}
+
+.pg-content .programacao-dia {
+    color: var(--laranja);
+}
+
+.pg-content h3 {
+    margin-bottom: 20px;
+
+    color: var(--branco);
+
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+.pg-content p {
+    margin-bottom: 25px;
+
+    color: rgba(255, 255, 255, 0.8);
+
+    line-height: 1.8;
+}
+
+.pg-icon {
+    position: relative;
+    z-index: 1;
+
+    min-width: 130px;
+    height: 130px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background-color: rgba(214, 106, 31, 0.15);
+
+    color: var(--laranja);
+
+    font-size: 4rem;
+}
+
+@media (max-width: 767px) {
+    .programacao-card {
+        padding: 25px;
+    }
+
+    .pequenos-grupos-card {
+        padding: 35px 25px;
+
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .pg-icon {
+        max-width: 90px;
+        height: 90px;
+
+        font-size: 2.5rem;
+    }
+}
+
+/* ========================================
+   TEMA DO ANO
+======================================== */
+
+.tema-ano {
+    position: relative;
+
+    padding: 110px 0;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--marrom-escuro),
+            var(--marrom)
+        );
+
+    overflow: hidden;
+}
+
+.tema-ano::before {
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    top: -250px;
+    right: -150px;
+
+    border-radius: 50%;
+
+    background-color: rgba(214, 106, 31, 0.12);
+}
+
+.tema-ano::after {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    bottom: -200px;
+    left: -100px;
+
+    border-radius: 50%;
+
+    background-color: rgba(158, 43, 37, 0.15);
+}
+
+.tema-ano-content {
+    position: relative;
+    z-index: 1;
+
+    display: grid;
+
+    grid-template-columns: 1.5fr 1fr;
+
+    align-items: center;
+
+    gap: 80px;
+}
+
+
+/* ========================================
+   TEXTO DO TEMA
+======================================== */
+
+.tema-ano-texto {
+    color: var(--branco);
+}
+
+.tema-ano-label {
+    margin-bottom: 15px;
+
+    font-size: 0.85rem;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    color: var(--laranja);
+}
+
+.tema-ano-texto h2 {
+    margin-bottom: 25px;
+
+    font-size: clamp(3rem, 6vw, 5.5rem);
+
+    line-height: 0.95;
+
+    color: var(--branco);
+}
+
+.tema-ano-texto h2 span {
+    display: block;
+
+    color: var(--laranja);
+}
+
+.tema-ano-intro {
+    max-width: 650px;
+
+    margin-bottom: 20px;
+
+    font-size: 1.25rem;
+    font-weight: 500;
+
+    line-height: 1.6;
+}
+
+.tema-ano-texto p:not(.tema-ano-label):not(.tema-ano-intro) {
+    max-width: 650px;
+
+    margin-bottom: 30px;
+
+    color: rgba(255, 255, 255, 0.78);
+
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   DESTAQUE 2026
+======================================== */
+
+.tema-ano-destaque {
+    position: relative;
+
+    min-height: 350px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(214, 106, 31, 0.22),
+            rgba(58, 31, 22, 0.2)
+        );
+}
+
+.tema-ano-numero {
+    font-size: clamp(4rem, 8vw, 7rem);
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    color: rgba(255, 255, 255, 0.08);
+}
+
+.tema-ano-fogo {
+    margin-top: -20px;
+
+    font-size: 4rem;
+
+    color: var(--laranja);
+}
+
+.tema-ano-destaque p {
+    margin-top: 15px;
+
+    font-size: 0.9rem;
+
+    letter-spacing: 4px;
+
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.tema-ano-destaque strong {
+    display: block;
+
+    margin-top: 8px;
+
+    font-size: 1.4rem;
+
+    color: var(--branco);
+}
+
+
+/* ========================================
+   BOTÃO DO TEMA
+======================================== */
+
+.btn-tema {
+    padding: 13px 26px;
+
+    background-color: var(--laranja);
+
+    border: 2px solid var(--laranja);
+
+    color: var(--branco);
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.btn-tema:hover {
+    background-color: var(--branco);
+
+    border-color: var(--branco);
+
+    color: var(--marrom-escuro);
+
+    transform: translateY(-2px);
+}
+
+@media (max-width: 767px) {
+    .tema-ano {
+        padding: 80px 0;
+    }
+
+    .tema-ano-content {
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+    }
+
+    .tema-ano-destaque {
+        min-height: 280px;
+
+        width: 280px;
+
+        margin: 0 auto;
+    }
+}
+
+/* ========================================
+   EVENTOS
+======================================== */
+
+.eventos-preview {
+    padding: 100px 0;
+
+    background-color: var(--branco);
+}
+
+
+.evento-card {
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--creme);
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.evento-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 15px 35px rgba(58, 31, 22, 0.12);
+}
+
+
+/* ========================================
+   DATA
+======================================== */
+
+.evento-data {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 20px 25px;
+
+    background-color: var(--marrom-escuro);
+
+    color: var(--branco);
+}
+
+.evento-dia {
+    font-size: 2.5rem;
+
+    font-weight: 800;
+
+    line-height: 1;
+}
+
+.evento-mes {
+    font-size: 0.9rem;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: var(--laranja);
+}
+
+
+/* ========================================
+   INFORMAÇÕES
+======================================== */
+
+.evento-info {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 30px;
+}
+
+.evento-tipo {
+    margin-bottom: 10px;
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: var(--vermelho);
+}
+
+.evento-info h3 {
+    margin-bottom: 15px;
+
+    color: var(--marrom-escuro);
+
+    font-size: 1.5rem;
+}
+
+.evento-info p {
+    margin-bottom: 20px;
+
+    color: #5a504b;
+
+    line-height: 1.7;
+}
+
+.evento-local {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 20px;
+
+    color: var(--marrom);
+
+    font-size: 0.9rem;
+
+    font-weight: 600;
+}
+
+.evento-local i {
+    color: var(--laranja);
+}
+
+
+/* ========================================
+   BOTÃO
+======================================== */
+
+.eventos-button {
+    margin-top: 50px;
+
+    text-align: center;
+}
+
+/* ========================================
+   VISITE-NOS
+======================================== */
+
+.visite {
+    padding: 110px 0;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--vermelho),
+            var(--marrom-escuro)
+        );
+
+    color: var(--branco);
+}
+
+.visite-content {
+    display: grid;
+
+    grid-template-columns: 1.3fr 1fr;
+
+    align-items: center;
+
+    gap: 80px;
+}
+
+
+/* ========================================
+   TEXTO
+======================================== */
+
+.visite-label {
+    margin-bottom: 15px;
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    color: var(--laranja);
+}
+
+.visite-texto h2 {
+    margin-bottom: 25px;
+
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+
+    line-height: 1.05;
+
+    color: var(--branco);
+}
+
+.visite-texto p:not(.visite-label) {
+    max-width: 650px;
+
+    margin-bottom: 15px;
+
+    color: rgba(255, 255, 255, 0.82);
+
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   BOTÃO
+======================================== */
+
+.btn-visite {
+    margin-top: 20px;
+
+    padding: 13px 26px;
+
+    background-color: var(--laranja);
+
+    border: 2px solid var(--laranja);
+
+    color: var(--branco);
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.btn-visite:hover {
+    background-color: var(--branco);
+
+    border-color: var(--branco);
+
+    color: var(--marrom-escuro);
+
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   HORÁRIOS
+======================================== */
+
+.visite-horarios {
+    padding: 40px;
+
+    border-radius: 12px;
+
+    background-color: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    backdrop-filter: blur(5px);
+}
+
+.visite-horarios h3 {
+    margin-bottom: 30px;
+
+    font-size: 1.6rem;
+
+    color: var(--branco);
+}
+
+.horario-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 20px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.horario-icon {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background-color: var(--laranja);
+
+    color: var(--branco);
+}
+
+.horario-item strong,
+.visite-local strong {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: var(--branco);
+}
+
+.horario-item span,
+.visite-local span {
+    display: block;
+
+    color: rgba(255, 255, 255, 0.7);
+
+    font-size: 0.9rem;
+}
+
+
+/* ========================================
+   LOCAL
+======================================== */
+
+.visite-local {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding-top: 25px;
+}
+
+.visite-local > i {
+    font-size: 1.8rem;
+
+    color: var(--laranja);
+}
+
+@media(max-width: 767px) {
+    .visite {
+        padding: 80px 0;
+    }
+
+    .visite-content {
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+    }
+
+    .visite-horarios {
+        padding: 30px 25px;
+    }
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.footer {
+    padding: 70px 0 0;
+
+    background-color: var(--marrom-escuro);
+
+    color: var(--branco);
+}
+
+.footer-content {
+    display: grid;
+
+    grid-template-columns:
+        1.5fr
+        1fr
+        1.2fr
+        1fr;
+
+    gap: 50px;
+
+    padding-bottom: 60px;
+}
+
+
+/* ========================================
+   MARCA
+======================================== */
+
+.footer-brand img {
+    width: 150px;
+
+    height: auto;
+
+    margin-bottom: 20px;
+}
+
+.footer-brand p {
+    max-width: 260px;
+
+    color: rgba(255, 255, 255, 0.65);
+
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   TÍTULOS
+======================================== */
+
+.footer h3 {
+    margin-bottom: 20px;
+
+    font-size: 1rem;
+
+    color: var(--laranja);
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+}
+
+
+/* ========================================
+   LINKS
+======================================== */
+
+.footer-links {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.footer-links a {
+    color: rgba(255, 255, 255, 0.7);
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--laranja);
+}
+
+
+/* ========================================
+   INFORMAÇÕES
+======================================== */
+
+.footer-info p {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    margin-bottom: 12px;
+
+    color: rgba(255, 255, 255, 0.7);
+
+    line-height: 1.5;
+}
+
+.footer-info i {
+    color: var(--laranja);
+}
+
+
+/* ========================================
+   REDES SOCIAIS
+======================================== */
+
+.social-links {
+    display: flex;
+
+    gap: 10px;
+}
+
+.social-links a {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background-color: rgba(255, 255, 255, 0.08);
+
+    color: var(--branco);
+
+    text-decoration: none;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: var(--laranja);
+
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   COPYRIGHT
+======================================== */
+
+.footer-bottom {
+    padding: 25px 0;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+    text-align: center;
+}
+
+.footer-bottom p {
+    margin: 0;
+
+    color: rgba(255, 255, 255, 0.5);
+
+    font-size: 0.85rem;
+}
+
+@media (max-width: 767px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+        padding-bottom: 40px;
+    }
+
+    .footer-brand p {
+        max-width: 100%;
+    }
+}

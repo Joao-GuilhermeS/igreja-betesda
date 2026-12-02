@@ -1,0 +1,239 @@
+/*Identidade visual - Paleta de Cores*/
+:root {
+    --marrom-escuro: #3A1F16;
+    --marrom: #5A2D1E;
+    --vermelho: #9E2B25;
+    --laranja: #D66A1F;
+    --creme: #F6F0E8;
+    --branco: #FFFFFF;
+    --texto: #2B211D;
+}
+
+/*CONFIGURAÇÕES GERAIS*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--texto);
+    background-color: var(--branco);
+}
+
+/*NAVBAR*/
+.navbar {
+    background-color: var(--marrom-escuro);
+    padding: 12px 0;
+}
+
+.navbar-brand img {
+    height: 70px;
+    width: auto;
+    display: block;
+}
+
+.navbar .nav-link {
+    color: var(--branco);
+    font-weight: 500;
+    margin-left: 18px;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: var(--laranja);
+}
+
+.navbar .nav-link.active {
+    color: var(--laranja);
+}
+
+.navbar-toggler {
+    border: 1px solid rgba(255, 255, 255, 0);
+    color: var(--branco);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler i {
+    font-size: 1.6rem;
+}
+
+@media (max-width: 991px) {
+    .navbar-brand img {
+        height: 60px;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+}
+
+/*HERO*/
+.hero {
+    position: relative;
+    min-height: 80vh;
+
+    display: flex;
+    align-items: center;
+
+    background-image: url("../assets/images/home-site-Betesda.jpg");
+    background-size: cover;
+    background-position: center;
+
+    overflow: hidden;
+}
+
+.hero-overplay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(10, 15, 10, 0.40);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+
+    max-width: 850px;
+
+    padding-top: 60px;
+    padding-bottom: 60px;
+
+    color: var(--branco);
+}
+
+.hero-subtitle {
+    margin-bottom: 15px;
+
+    font-size: 0.9rem;
+    font-weight: 700;
+
+    letter-spacing: 4px;
+
+    color: var(--laranja);
+}
+
+.hero h1 {
+    margin-bottom: 25px;
+
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.hero-description {
+    max-width: 650px;
+
+    margin-bottom: 35px;
+
+    font-size: 1.1rem;
+    line-height: 1.7;
+
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/*BOTÕES DO HERO*/
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+.btn-primary-custom {
+    padding: 13px 26px;
+
+    background-color: var(--laranja);
+    color: var(--branco);
+
+    border: 2px solid var(--laranja);
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--vermelho);
+    border-color: var(--vermelho);
+
+    color: var(--branco);
+
+    transform: translateY(-2px);
+}
+
+.btn-outline-custom {
+    padding: 13px 26px;
+
+    color: var(--branco);
+
+    border: 2px solid rgba(255, 255, 255, 0.7);
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.btn-outline-custom:hover {
+    background-color: var(--branco);
+
+    color: var(--marrom-escuro);
+
+    transform: translateY(-2px);
+}
+
+/*QUEM SOMOS*/
+.sobre-preview {
+    padding: 100px 0;
+    background-color: var(--creme);
+}
+
+.sobre-content {
+    max-width: 800px;
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+.section-subtitle {
+    margin-bottom: 15px;
+
+    font-size: 0.85rem;
+    font-weight: 700;
+
+    letter-spacing: 4px;
+
+    color: var(--vermelho);
+}
+
+.sobre-content h2 {
+    margin-bottom: 25px;
+
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.2;
+
+    color: var(--marrom-escuro);
+}
+
+.sobre-content p:not(.section-subtitle) {
+    margin-bottom: 15px;
+
+    font-size: 1.05rem;
+    line-height: 1.8;
+
+    color: #5a504b;
+}
+
+.sobre-content .btn {
+    margin-top: 20px;
+}

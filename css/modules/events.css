@@ -1,0 +1,473 @@
+/* =========================================================
+   EVENTOS
+========================================================= */
+
+.eventos-proximos,
+.eventos-realizados {
+    background: #fff;
+}
+
+
+.eventos-calendario {
+    background: #f8f4f1;
+}
+
+
+/* ---------- Card ---------- */
+
+.evento-card {
+    height: 100%;
+
+    background: #fff;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(74, 36, 23, 0.08);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+
+.evento-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 18px 40px rgba(74, 36, 23, 0.16);
+}
+
+
+.evento-card-img {
+    position: relative;
+
+    height: 230px;
+
+    overflow: hidden;
+}
+
+
+.evento-card-img img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .5s ease;
+}
+
+
+.evento-card:hover img {
+    transform: scale(1.08);
+}
+
+
+.evento-status {
+    position: absolute;
+
+    top: 15px;
+
+    right: 15px;
+
+    padding: 7px 14px;
+
+    border-radius: 30px;
+
+    font-size: .72rem;
+
+    font-weight: 700;
+
+    letter-spacing: .5px;
+}
+
+
+.evento-status.realizado {
+    background: #4a2417;
+
+    color: white;
+}
+
+
+.evento-card-body {
+    padding: 24px;
+}
+
+
+.evento-data {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #a84b27;
+
+    font-size: .85rem;
+
+    font-weight: 600;
+
+    margin-bottom: 12px;
+}
+
+
+.evento-card-body h3 {
+    color: #4a2417;
+
+    font-size: 1.45rem;
+
+    margin-bottom: 14px;
+
+    font-weight: 700;
+}
+
+
+.evento-card-body p {
+    color: #6d6d6d;
+
+    line-height: 1.7;
+
+    font-size: .95rem;
+
+    margin-bottom: 20px;
+}
+
+
+.evento-local {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 8px;
+
+    color: #777;
+
+    font-size: .85rem;
+
+    margin-bottom: 20px;
+}
+
+
+.evento-local i {
+    color: #a84b27;
+}
+
+
+.evento-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #a84b27;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    font-size: .9rem;
+
+    transition: gap .3s ease;
+}
+
+
+.evento-btn:hover {
+    gap: 12px;
+
+    color: #7d341d;
+}
+
+/* =========================================================
+   PÁGINA INDIVIDUAL DE EVENTO
+========================================================= */
+
+.evento-detalhe-hero {
+    background:
+        linear-gradient(
+            135deg,
+            #3b1e15,
+            #6b3324
+        );
+
+    color: #fff;
+
+    padding: 55px 0 70px;
+}
+
+.evento-voltar {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: rgba(255,255,255,.8);
+
+    text-decoration: none;
+
+    font-size: .9rem;
+
+    margin-bottom: 35px;
+
+    transition: color .3s ease;
+}
+
+.evento-voltar:hover {
+    color: #fff;
+}
+
+.evento-detalhe-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.25fr)
+        minmax(300px, .75fr);
+
+    gap: 55px;
+
+    align-items: center;
+}
+
+.evento-detalhe-imagem img {
+    width: 100%;
+
+    height: 500px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.25);
+}
+
+.evento-detalhe-status {
+    display: inline-block;
+
+    padding: 7px 15px;
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,.12);
+
+    border: 1px solid rgba(255,255,255,.2);
+
+    font-size: .75rem;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 18px;
+}
+
+.evento-detalhe-info h1 {
+    font-size: clamp(2.3rem, 5vw, 4rem);
+
+    font-weight: 800;
+
+    line-height: 1.05;
+
+    margin-bottom: 35px;
+}
+
+.evento-info-item {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+.evento-info-item i {
+    font-size: 1.4rem;
+
+    color: #f1a05d;
+
+    margin-top: 2px;
+}
+
+.evento-info-item div {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+.evento-info-item strong {
+    font-size: .8rem;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+    color: rgba(255,255,255,.6);
+}
+
+.evento-info-item span {
+    font-size: 1rem;
+
+    color: #fff;
+}
+
+
+/* ---------- Sobre ---------- */
+
+.evento-detalhe-sobre {
+    background: #fff;
+}
+
+.evento-texto {
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+.evento-texto h2 {
+    color: #4a2417;
+
+    font-size: 2.3rem;
+
+    margin: 10px 0 20px;
+
+    font-weight: 700;
+}
+
+.evento-texto p {
+    color: #666;
+
+    font-size: 1.05rem;
+
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+
+/* ---------- Galeria ---------- */
+
+.evento-galeria {
+    background: #f8f4f1;
+}
+
+.evento-galeria-item {
+    display: block;
+
+    width: 100%;
+
+    height: 220px;
+
+    padding: 0;
+
+    border: 0;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+    background: none;
+}
+
+.evento-galeria-item img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition:
+        transform .45s ease,
+        filter .3s ease;
+}
+
+.evento-galeria-item:hover img {
+    transform: scale(1.07);
+
+    filter: brightness(.82);
+}
+
+
+/* ---------- Evento não encontrado ---------- */
+
+.evento-nao-encontrado {
+    padding: 120px 0;
+
+    min-height: 60vh;
+
+    display: flex;
+
+    align-items: center;
+}
+
+.evento-nao-encontrado i {
+    display: block;
+
+    font-size: 4rem;
+
+    color: #a84b27;
+
+    margin-bottom: 20px;
+}
+
+.evento-nao-encontrado h1 {
+    color: #4a2417;
+
+    margin-bottom: 15px;
+}
+
+.evento-nao-encontrado p {
+    color: #777;
+
+    margin-bottom: 25px;
+}
+
+
+/* ---------- Responsividade ---------- */
+
+@media (max-width: 991px) {
+
+    .evento-detalhe-grid {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+    }
+
+    .evento-detalhe-imagem img {
+        height: 420px;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .evento-detalhe-hero {
+        padding: 35px 0 50px;
+    }
+
+    .evento-detalhe-imagem img {
+        height: 300px;
+
+        border-radius: 14px;
+    }
+
+    .evento-detalhe-info h1 {
+        font-size: 2.3rem;
+    }
+
+    .evento-galeria-item {
+        height: 150px;
+    }
+
+}

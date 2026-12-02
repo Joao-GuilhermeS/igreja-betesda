@@ -23,3 +23,5 @@ A solução é estática e informativa. Dados e conteúdo ficam nos arquivos do 
 ## Validação comunitária
 
 O registro da apresentação da aplicação, das sugestões recebidas e dos ajustes está em [validacao-comunidade.md](validacao-comunidade.md).
+
+A organização técnica do site está descrita em [arquitetura.md](arquitetura.md).
