@@ -323,53 +323,6 @@ export const pequenosGrupos = {
     }
 };
 
-function obterPastaPG(chave) {
-
-    const pastas = {
-
-        renascer: "pg-renascer",
-
-        unidade: "pg-unidade",
-
-        sintonia: "pg-sintonia",
-
-        alianca: "pg-alianca",
-
-        multiplicacao: "pg-multiplicacao",
-
-        comunhao: "pg-comunhao",
-
-        conexao: "pg-conexao",
-
-        abencoadas: "pg-abencoadas-do-senhor",
-
-        emanuel: "pg-emanuel",
-
-        maranata: "pg-maranata",
-
-        mulheresQueOram: "pg-mulheres-que-oram",
-
-        mulheresTransformadas: "pg-mulheres-transformadas",
-
-        heroinasDaFe: "pg-heroinas-da-fe",
-
-        ekballo: "pg-ekballo",
-
-        azusa: "pg-azusa",
-
-        atos: "pg-atos",
-
-        metanoia: "pg-metanoia",
-
-        guerreirosDeFe: "pg-guerreiros-de-fe"
-
-    };
-
-
-    return pastas[chave];
-
-}
-
 export function obterPastaPG(chave) {
 
     const pastas = {
