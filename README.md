@@ -1,3 +1,10 @@
+Equipe trabalho:
+ MICHEL BARBOSA BRASI
+ JOÃO GUILHERME PINTO SOUZA DO NASCIMENTO
+
+
+
+
 # Igreja Betesda Central
 
 Site institucional estático da Igreja Betesda Central, em Quixeramobim, Ceará. A aplicação reúne informações da igreja, ministérios, pequenos grupos, eventos, temas anuais e contato.
